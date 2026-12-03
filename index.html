@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reeler — 3D Kinetik Musiqa, Lyrics va Audio Vizualizator (macOS &amp; Windows)</title>
+  <meta name="description" content="Spotify, Apple Music va MP3 uchun 3D kinetik so'zma-so'z lyrics, 5 ta studio audio vizualizator va jonli WebGL fon. Bir martalik Lifetime litsenziya." />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="./icon.png" alt="Reeler" />
+        <span>Reeler</span>
+        <span class="ver-badge" id="siteVersion">v1.0.0</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Imkoniyatlar</a>
+        <a href="#install">Mac’da o‘rnatish</a>
+        <a href="#pricing">Narxlar</a>
+        <a href="#faq">Savollar</a>
+      </div>
+      <a href="#download" class="btn btn-sm btn-light">Yuklab olish</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero container">
+    <div class="hero-pill">✦ macOS (M1–M4) &amp; Windows 10/11 • Oylik obunasiz</div>
+    <h1>Musiqangizni <span class="grad-text">3D Kinetik</span> san’atga aylantiring</h1>
+    <p class="hero-sub">
+      Spotify, Apple Music, YouTube Music va MP3 fayllaringiz uchun so‘zma-so‘z 3D uchuvchi lyrics,
+      5 ta studio audio vizualizator, jonli WebGL suyuq fon va 2-monitor sinxronizatsiyasi.
+    </p>
+
+    <div class="hero-actions" id="download">
+      <a id="btnDlMac" href="#install" class="btn btn-primary">
+        <span class="os-icon"></span>
+        <span>
+          <strong>macOS uchun yuklab olish</strong>
+          <small>Bepul • Apple Silicon (M1–M4)</small>
+        </span>
+      </a>
+      <a id="btnDlWin" href="#pricing" class="btn btn-glass">
+        <span class="os-icon">⊞</span>
+        <span>
+          <strong>Windows uchun yuklab olish</strong>
+          <small>Bepul • Windows 10 / 11 (64-bit)</small>
+        </span>
+      </a>
+    </div>
+    <div class="hero-note">
+      Bepul yuklab oling va sinab ko‘ring • Pro versiya — bir martalik <strong>Lifetime</strong> to‘lov
+    </div>
+
+    <!-- Interactive Live App Showcase Mockup -->
+    <div class="showcase-shell">
+      <div class="showcase-topbar">
+        <div class="traffic-lights"><span></span><span></span><span></span></div>
+        <div class="showcase-tabs" role="tablist">
+          <button class="sc-tab active" data-sc="kinetic">3D Lyrics</button>
+          <button class="sc-tab" data-sc="viz">Vizualizator</button>
+          <button class="sc-tab" data-sc="clock">Soat Rejimi</button>
+        </div>
+        <div class="showcase-live-tag">● Spotify Live</div>
+      </div>
+
+      <div class="showcase-stage" id="showcaseStage" data-mode="kinetic">
+        <!-- Mode 1: Kinetic 3D Preview -->
+        <div class="sc-view sc-kinetic">
+          <div class="sc-word prev" id="scPrev">through</div>
+          <div class="sc-word up2" id="scUp2">makes</div>
+          <div class="sc-word up1" id="scUp1">you</div>
+          <div class="sc-word hero" id="scHero">feel</div>
+          <div class="sc-mini-eq" id="scMiniEq"></div>
+        </div>
+
+        <!-- Mode 2: Visualizer Preview -->
+        <div class="sc-view sc-viz">
+          <div class="sc-halo-ring">
+            <img src="./icon.png" alt="Album" />
+          </div>
+          <div class="sc-viz-bars" id="scVizBars"></div>
+          <div class="sc-viz-meta">
+            <strong>Neon Afterglow</strong>
+            <span>Real-time Bass &amp; Frequency Visualizer</span>
+          </div>
+        </div>
+
+        <!-- Mode 3: Standby Clock Preview -->
+        <div class="sc-view sc-clock">
+          <div class="sc-clock-time" id="scClockTime">21:45</div>
+          <div class="sc-clock-card">
+            <img src="./icon.png" alt="Cover" />
+            <div>
+              <strong>Die For You</strong>
+              <span>The Weeknd • Spotify</span>
+              <div class="sc-progress"><span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Features Bento Grid -->
+  <section id="features" class="section container">
+    <div class="section-head">
+      <span class="eyebrow">IMKONIYATLAR</span>
+      <h2>Eng zo‘r music setup uchun kerak bo‘ladigan hamma narsa</h2>
+    </div>
+
+    <div class="bento-grid">
+      <article class="bento-card wide">
+        <div class="bento-icon">✦</div>
+        <h3>5 ta Kinetik Lyrics Modeli</h3>
+        <p><strong>3D Uchish</strong> (motion-blur bilan), <strong>Neon Slayd</strong>, <strong>To‘lqinli Qalqish</strong>, <strong>Minimal Fokus</strong> (Reels/Shorts uchun) va <strong>Karaoke Oqim</strong>. Matn tezligi, tayming siljishi va shrift o‘lchamini o‘zingiz boshqarasiz.</p>
+      </article>
+
+      <article class="bento-card">
+        <div class="bento-icon">◈</div>
+        <h3>5 ta Studio Audio Vizualizator</h3>
+        <p>Halqa + aylanuvchi albom diski, 5 qatlamli silliq Bezier to‘lqinlar, vertikal neon ekvalayzer, puls halqalar va 3D Spektr.</p>
+      </article>
+
+      <article class="bento-card">
+        <div class="bento-icon">♫</div>
+        <h3>Spotify, Apple Music &amp; MP3</h3>
+        <p>Mac va Windows’da qo‘shiqni avtomatik ushlaydi, LRCLIB’dan sinxron matn va yuqori sifatli muqovani darhol yuklaydi.</p>
+      </article>
+
+      <article class="bento-card">
+        <div class="bento-icon">◐</div>
+        <h3>Maxsus 4-Rangli Gradiyent</h3>
+        <p>Albom muqovasidan avtomatik jonli WebGL fon yoki o‘zingiz tanlagan 4 rangli maxsus gradiyent palitrasi.</p>
+      </article>
+
+      <article class="bento-card">
+        <div class="bento-icon">❐</div>
+        <h3>2-Monitor Sinxron Rejim</h3>
+        <p>Bitta tugma bilan 2-monitorda toza to‘liq ekran sinxron oynasi ochiladi — xuddi professional desktop setup’lardek.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Mac Unsigned 10-Second Install Guide -->
+  <section id="install" class="section container">
+    <div class="install-panel">
+      <div class="install-left">
+        <span class="eyebrow">MACOS O‘RNATISH (10 SONIYA)</span>
+        <h2>Mac’da ogohlantirishsiz ochish bo‘yicha ko‘rsatma</h2>
+        <p>
+          Reeler mustaqil (indie) ilova bo‘lgani uchun Apple notarizatsiyasiz tarqatiladi.
+          Birinchi marta ochishda macOS <em>“Apple could not verify”</em> desa, quyidagi 1 qatorli buyruqni Terminalda bajaring:
+        </p>
+        <div class="code-copy-box">
+          <code id="macFixCmd">xattr -cr /Applications/Reeler.app && open /Applications/Reeler.app</code>
+          <button id="btnCopyCmd" class="btn btn-sm btn-light">Nusxalash</button>
+        </div>
+        <p class="install-alt">
+          Yoki: <strong>Reeler.app</strong> ni <code>Applications</code> ga ko‘chiring → <strong>System Settings → Privacy &amp; Security → Open Anyway</strong> bosing.
+        </p>
+      </div>
+      <div class="install-steps">
+        <div class="step-row">
+          <span class="step-num">1</span>
+          <div>
+            <strong>Yuklab oling va oching</strong>
+            <span><code>Reeler-macOS-arm64.zip</code> faylini ochib, <code>Reeler.app</code> ni Applications’ga tashlang.</span>
+          </div>
+        </div>
+        <div class="step-row">
+          <span class="step-num">2</span>
+          <div>
+            <strong>Spotify / Music ruxsatini bering</strong>
+            <span>Birinchi ishga tushganda <strong>Allow</strong> bosing — qo‘shiqlar avtomatik ulanadi.</span>
+          </div>
+        </div>
+        <div class="step-row">
+          <span class="step-num">3</span>
+          <div>
+            <strong>Lifetime kalitni kiriting (PRO)</strong>
+            <span>Yuqoridagi <strong>✦ PRO</strong> tugmasidan kalitingizni faollashtiring va umrbod foydalaning.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing: Free vs Lifetime PRO -->
+  <section id="pricing" class="section container">
+    <div class="section-head">
+      <span class="eyebrow">NARXLAR</span>
+      <h2>Bir marta to‘lang. Umrbod foydalaning.</h2>
+      <p>Hech qanday oylik obuna va yashirin yechib olishlar yo‘q.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <!-- Free Plan -->
+      <div class="price-card">
+        <div class="price-tier">Bepul</div>
+        <div class="price-val">$0</div>
+        <div class="price-sub">Cheksiz muddat • Sinab ko‘rish uchun</div>
+        <ul class="price-list">
+          <li>✓ Spotify, Apple Music &amp; Windows Live Sync</li>
+          <li>✓ MP3 / WAV / FLAC + avtomatik LRCLIB matn</li>
+          <li>✓ Soat (Standby) va Karaoke rejimlari</li>
+          <li>✓ <code>3D Uchish</code> Lyrics modeli</li>
+          <li>✓ <code>Halqa</code> Audio Vizualizatori</li>
+          <li>✓ Avto albom ranglari + 2 ta gradiyent</li>
+          <li>✓ Jonli Mikrofon (<code>M</code>) bass reaksiyasi</li>
+        </ul>
+        <a href="#download" class="btn btn-glass full-w">Bepul yuklab olish</a>
+      </div>
+
+      <!-- Lifetime PRO Plan -->
+      <div class="price-card featured">
+        <div class="popular-badge">✦ ENG MASHHUR — LIFETIME</div>
+        <div class="price-tier">Reeler PRO</div>
+        <div class="price-val-row">
+          <span class="price-val" id="priceUsd">$12.99</span>
+          <span class="price-uzs" id="priceUzs">yoki 99 000 so‘m</span>
+        </div>
+        <div class="price-sub">Bir martalik to‘lov • macOS + Windows • Barcha yangilanishlar</div>
+        <ul class="price-list">
+          <li>✓ Bepul versiyadagi barcha imkoniyatlar</li>
+          <li>✓ <strong>Barcha 5 ta Lyrics Modellari</strong> (Neon Slayd, To‘lqinli, Fokus)</li>
+          <li>✓ <strong>Matn tezligi</strong> va <strong>shrift o‘lchami</strong> sozlamalari</li>
+          <li>✓ <strong>Barcha 5 ta Audio Vizualizator</strong> (To‘lqin, Ustunlar, Puls, Spektr)</li>
+          <li>✓ <strong>Maxsus 4-rangli Gradient Palitrasi</strong> va oqim tezligi</li>
+          <li>✓ <strong>2-Monitor (Dual Screen)</strong> sinxron rejimi</li>
+          <li>✓ Internetsiz ham ishlaydigan shaxsiy <strong>Lifetime kalit</strong></li>
+        </ul>
+        <div class="pro-buy-stack">
+          <a id="btnBuyCard" href="#" target="_blank" rel="noopener" class="btn btn-gold full-w">
+            ✦ Karta orqali sotib olish (Visa / Mastercard / Apple Pay)
+          </a>
+          <a id="btnBuyTelegram" href="#" target="_blank" rel="noopener" class="btn btn-tg full-w">
+            ✈ Click / Payme / Uzcard (Telegram orqali olish)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section container">
+    <div class="section-head">
+      <span class="eyebrow">KO‘P SO‘RALADIGAN SAVOLLAR</span>
+      <h2>Savollaringizga javoblar</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>Lifetime litsenziya qanday ishlaydi? Har oy pul yechiladimi?</summary>
+        <p>Yo‘q! Reeler PRO — bir martalik xarid. To‘lovdan so‘ng sizga shaxsiy litsenziya kaliti beriladi. Uni ilova ichidagi <strong>✦ PRO</strong> oynasiga kiritasiz va barcha Pro funksiyalar umrbod ochiladi.</p>
+      </details>
+      <details>
+        <summary>Bitta kalitni ham Mac, ham Windows’da ishlatsa bo‘ladimi?</summary>
+        <p>Ha, litsenziyangizni kompyuteringizni almashtirganda <strong>Litsenziyani o‘chirish</strong> tugmasi orqali yangi qurilmaga o‘tkazishingiz mumkin.</p>
+      </details>
+      <details>
+        <summary>Spotify va Apple Music’da qaysi qo‘shiqlarda matn chiqadi?</summary>
+        <p>Ilova ochiq LRCLIB bazasidan millionlab qo‘shiqlarning sinxron matnini avtomatik topadi. Agar biror kamyob qo‘shiq topilmasa, o‘zingizning <code>.lrc</code> faylingizni sudrab tashlashingiz mumkin.</p>
+      </details>
+      <details>
+        <summary>Windows’da YouTube Music bilan ishlaydimi?</summary>
+        <p>Ha! Windows 10/11’da Reeler tizimning WinRT Media xizmati orqali Spotify, Apple Music, Chrome/Edge’dagi YouTube Music, Yandex Music va VLC’ni avtomatik taniydi.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer class="footer container">
+    <div class="brand">
+      <img src="./icon.png" alt="Reeler" />
+      <span>Reeler</span>
+    </div>
+    <p>© 2026 Reeler — 3D Kinetic Music &amp; Lyrics Visualizer</p>
+  </footer>
+
+  <script src="./config.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
