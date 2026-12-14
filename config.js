@@ -15,6 +15,6 @@ window.REELER_SITE_CONFIG = {
   telegramBuyUrl: 'https://t.me/narcoadmins?text=Salom!%20Reeler%20PRO%20Lifetime%20litsenziya%20sotib%20olmoqchiman',
 
   // 4. Narxlar
-  priceUsd: '$9.99',
-  priceUzs: '99 000 so‘m',
+  priceUsd: '$6.12',
+  priceUzs: '50 000 so‘m',
 };
